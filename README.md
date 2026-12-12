@@ -66,13 +66,13 @@
 
 WordLift provides AI‑powered SEO solutions that help businesses improve visibility, engage customers, and transform data into actionable insights. Their platform offers tools for semantic knowledge graphs, entity resolution, content optimization, and AI readiness monitoring, serving sectors such as e‑commerce, travel, legal services, and media. WordLift’s services include visibility solutions, product performance, AI agents, intelligence services, and a suite of free AI SEO tools, all aimed at enhancing digital presence across search platforms.
 
-**Areas:** AI · SEO · SemanticWeb · KnowledgeGraph · ContentOptimization · Company
+**Areas:** Artificial Intelligence · SEO · Semantic Web · Knowledge Graph · Content Optimization · Company
 
 ## WordLift on APIs.io
 
 Everything profiled for WordLift is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wordlift-io/](https://apis.io/providers/wordlift-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (56)
 
 - [WordLift Content Generation Completion API](https://apis.io/apis/wordlift-io/wordlift-io-content-generation-completion-api/) — Generation completions.
 - [WordLift Content Generation Fields API](https://apis.io/apis/wordlift-io/wordlift-io-content-generation-fields-api/) — List fields from graphql query.
@@ -89,6 +89,47 @@ Everything profiled for WordLift is published on APIs.io rather than in this rep
 - [WordLift Questions and Answers API](https://apis.io/apis/wordlift-io/wordlift-io-questions-and-answers-api/) — Operations on Q&A resources.
 - [WordLift Rules API](https://apis.io/apis/wordlift-io/wordlift-io-rules-api/) — Manage validation rules for Generative AI projects.
 - [WordLift Smart Contents API](https://apis.io/apis/wordlift-io/wordlift-io-smartcontents-api/) — Operations on Smart Content projects.
+- [WordLift Account API](https://apis.io/apis/wordlift-io/wordlift-io-account-api/) — Get Account Information
+- [WordLift Account Chunksets API](https://apis.io/apis/wordlift-io/wordlift-io-account-chunksets-api/) — Manage account chunksets
+- [WordLift Account Connector Field Controller API](https://apis.io/apis/wordlift-io/wordlift-io-account-connector-field-controller-api/) — The account-connector-field-controller API from WordLift, for account-connector-field-controller.
+- [WordLift Account Graph KPIs API](https://apis.io/apis/wordlift-io/wordlift-io-account-graph-kpis-api/) — Account-scoped graph KPI snapshots calculated by graph-sync.
+- [WordLift Account O Auth 2 Connector Controller API](https://apis.io/apis/wordlift-io/wordlift-io-account-o-auth-2-connector-controller-api/) — The account-o-auth-2-connector-controller API from WordLift, for account-o-auth-2-connector-controller.
+- [WordLift Account Stats API](https://apis.io/apis/wordlift-io/wordlift-io-account-stats-api/) — Account Statistics
+- [WordLift Accounts API](https://apis.io/apis/wordlift-io/wordlift-io-accounts-api/) — Manage Accounts
+- [WordLift Analytics Imports API](https://apis.io/apis/wordlift-io/wordlift-io-analytics-imports-api/) — Import Analytics data to the KG using different sources, e.g. Google Search Console.
+- [WordLift Analytics syncs API](https://apis.io/apis/wordlift-io/wordlift-io-analytics-syncs-api/) — Data about performed search analytics synchronizations to the KG
+- [WordLift API keys API](https://apis.io/apis/wordlift-io/wordlift-io-api-keys-api/) — Several named, revocable keys per account. Bearer token of the account's owner or of an administrator; keys get 403.
+- [WordLift Authors API](https://apis.io/apis/wordlift-io/wordlift-io-authors-api/) — Create structured data for authors.
+- [WordLift Botify Crawl Imports API](https://apis.io/apis/wordlift-io/wordlift-io-botify-crawl-imports-api/) — Import Botify Crawl data to KG
+- [WordLift Custom Domains API](https://apis.io/apis/wordlift-io/wordlift-io-custom-domains-api/) — Manage Custom Domains
+- [WordLift Data URI API](https://apis.io/apis/wordlift-io/wordlift-io-data-uri-api/) — Data URI for a Web page URL.
+- [WordLift Embedding API](https://apis.io/apis/wordlift-io/wordlift-io-embedding-api/) — Add embeddings to a Knowledge Graphs.
+- [WordLift Google Merchants API](https://apis.io/apis/wordlift-io/wordlift-io-google-merchants-api/) — Manage Google Merchants
+- [WordLift Google Search Console API](https://apis.io/apis/wordlift-io/wordlift-io-google-search-console-api/) — Access Google Search Console data
+- [WordLift Google Search Console Searches API](https://apis.io/apis/wordlift-io/wordlift-io-google-search-console-searches-api/) — Retrieve analytics data from Google Search Console
+- [WordLift Graph Sync Controller API](https://apis.io/apis/wordlift-io/wordlift-io-graph-sync-controller-api/) — The graph-sync-controller API from WordLift, for graph-sync-controller.
+- [WordLift Include Excludes API](https://apis.io/apis/wordlift-io/wordlift-io-include-excludes-api/) — The list of included or excluded URLs
+- [WordLift Internal Links API](https://apis.io/apis/wordlift-io/wordlift-io-internal-links-api/) — Create Internal Links.
+- [WordLift Link Groups API](https://apis.io/apis/wordlift-io/wordlift-io-link-groups-api/) — Link Groups
+- [WordLift Merchant Syncs API](https://apis.io/apis/wordlift-io/wordlift-io-merchant-syncs-api/) — Synchronize Products from the Merchant Feed
+- [WordLift Merchants API](https://apis.io/apis/wordlift-io/wordlift-io-merchants-api/) — Manage Merchants
+- [WordLift O Auth 2 Connector Controller API](https://apis.io/apis/wordlift-io/wordlift-io-o-auth-2-connector-controller-api/) — The o-auth-2-connector-controller API from WordLift, for o-auth-2-connector-controller.
+- [WordLift OAuth2 Authorized Clients API](https://apis.io/apis/wordlift-io/wordlift-io-oauth2-authorized-clients-api/) — Manage OAuth2 Authorized Clients
+- [WordLift Platform Consumptions API](https://apis.io/apis/wordlift-io/wordlift-io-platform-consumptions-api/) — Manage Platform Consumptions
+- [WordLift Platform Limits API](https://apis.io/apis/wordlift-io/wordlift-io-platform-limits-api/) — Manage Platform Limits
+- [WordLift Plugin Diagnostics API](https://apis.io/apis/wordlift-io/wordlift-io-plugin-diagnostics-api/) — Update Plugin Diagnostics data for WordPress clients.
+- [WordLift Redeem Codes API](https://apis.io/apis/wordlift-io/wordlift-io-redeem-codes-api/) — Manage redeem codes.
+- [WordLift Sitemap Imports API](https://apis.io/apis/wordlift-io/wordlift-io-sitemap-imports-api/) — Import sitemaps to the KG
+- [WordLift Subscriptions API](https://apis.io/apis/wordlift-io/wordlift-io-subscriptions-api/) — The Subscriptions API from WordLift, for subscriptions.
+- [WordLift Token exchange API](https://apis.io/apis/wordlift-io/wordlift-io-token-exchange-api/) — Exchanges a GitHub Actions OIDC token of a graph-sync job for a short-lived key.
+- [WordLift Tokens API](https://apis.io/apis/wordlift-io/wordlift-io-tokens-api/) — Read tokens connected to Graphs.
+- [WordLift Vector Search Nodes API](https://apis.io/apis/wordlift-io/wordlift-io-vector-search-nodes-api/) — Manage vector search nodes embeddings.
+- [WordLift Vector Search Queries API](https://apis.io/apis/wordlift-io/wordlift-io-vector-search-queries-api/) — Create vector search queries.
+- [WordLift Web Page Scrape API](https://apis.io/apis/wordlift-io/wordlift-io-web-page-scrape-api/) — Web Page Scrape API
+- [WordLift Web pages API](https://apis.io/apis/wordlift-io/wordlift-io-web-pages-api/) — Extract web page content
+- [WordLift Web Pages Imports API](https://apis.io/apis/wordlift-io/wordlift-io-web-pages-imports-api/) — Import Web Pages to the Graph
+- [WordLift Workload identity API](https://apis.io/apis/wordlift-io/wordlift-io-workload-identity-api/) — Lets the jobs of an account's graph-sync GitHub repository exchange their OIDC token for short-lived keys of the account. Bearer token of the account's…
+- [WordLift Add Ons API](https://apis.io/apis/wordlift-io/wordlift-io-add-ons-api/) — Retrieve Add-ons data
 
 ### Published properties
 
@@ -106,16 +147,35 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [WordLift Agentic Access](https://apis.io/agentic-access/wordlift-io/wordlift-io-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (25)
 
 The data models the API reads and writes.
 
+- [AccountInfo](https://apis.io/schemas/wordlift-io/wordlift-io-account-info/)
+- [CompletionRequest](https://apis.io/schemas/wordlift-io/wordlift-io-completion-request/)
 - [ContentGeneration](https://apis.io/schemas/wordlift-io/wordlift-io-content-generation/)
 - [ContentGenerationRequest](https://apis.io/schemas/wordlift-io/wordlift-io-content-generation-request/)
+- [ContentGenerationStats](https://apis.io/schemas/wordlift-io/wordlift-io-content-generation-stats/)
+- [Field](https://apis.io/schemas/wordlift-io/wordlift-io-field/)
+- [Key](https://apis.io/schemas/wordlift-io/wordlift-io-key/)
+- [Merchant](https://apis.io/schemas/wordlift-io/wordlift-io-merchant/)
+- [MerchantRequest](https://apis.io/schemas/wordlift-io/wordlift-io-merchant-request/)
+- [MerchantSync](https://apis.io/schemas/wordlift-io/wordlift-io-merchant-sync/)
+- [PageField](https://apis.io/schemas/wordlift-io/wordlift-io-page-field/)
+- [PageModel](https://apis.io/schemas/wordlift-io/wordlift-io-page-model/)
+- [PagePreset](https://apis.io/schemas/wordlift-io/wordlift-io-page-preset/)
+- [PageWord](https://apis.io/schemas/wordlift-io/wordlift-io-page-word/)
+- [QuestionAndAnswer](https://apis.io/schemas/wordlift-io/wordlift-io-question-and-answer/)
 - [QuestionAndAnswerSet](https://apis.io/schemas/wordlift-io/wordlift-io-question-and-answer-set/)
 - [Record](https://apis.io/schemas/wordlift-io/wordlift-io-record/)
+- [RenderRequest](https://apis.io/schemas/wordlift-io/wordlift-io-render-request/)
 - [Rule](https://apis.io/schemas/wordlift-io/wordlift-io-rule/)
 - [RuleRequest](https://apis.io/schemas/wordlift-io/wordlift-io-rule-request/)
+- [SitemapImportRequest](https://apis.io/schemas/wordlift-io/wordlift-io-sitemap-import-request/)
+- [SmartContentProject](https://apis.io/schemas/wordlift-io/wordlift-io-smart-content-project/)
+- [UpdateQuestionAndAnswerRequest](https://apis.io/schemas/wordlift-io/wordlift-io-update-question-and-answer-request/)
+- [Word](https://apis.io/schemas/wordlift-io/wordlift-io-word/)
+- [WordRequest](https://apis.io/schemas/wordlift-io/wordlift-io-word-request/)
 
 #### JSON-LD (1)
 
@@ -164,32 +224,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.6** — strong · rubric 0.30.0 · scored 2026-11-29
+**Kin Score 49.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 65.0 |
-| Contract governance | 79.1 |
+| Contract quality | 68.1 |
+| Contract governance | 22.0 |
 | Operational transparency | 11.9 |
-| Developer ergonomics | 46.9 |
-| Access clarity | 48.5 |
+| Developer ergonomics | 42.3 |
+| Access clarity | 51.1 |
 
-**Agent readiness 39.8** — agent-ready (gated down from agent-native)
+**Agent readiness 30.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | verified |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
